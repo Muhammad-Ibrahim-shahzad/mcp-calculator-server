@@ -1,0 +1,9 @@
+name: calculator-server
+description: A simple calculator MCP server
+version: 1.0.0
+runtime: python
+startCommand:
+  type: stdio
+  command: python
+  args:
+    - mcp_server.py
